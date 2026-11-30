@@ -1,6 +1,6 @@
 # Prints With Passion — GSC Query Cannibalization & Search Intent Resolution Report
 
-- **Last Audited:** `2026-11-23T16:57:42.256Z`
+- **Last Audited:** `2026-11-30T17:55:24.755Z`
 - **Forecasted Transactional Targets Checked:** `25`
 - **Protected Smart Sub-Collections:** `48`
 - **High-Overlap Cannibalization Pairs Detected (`Jaccard >= 0.72`):** `1`

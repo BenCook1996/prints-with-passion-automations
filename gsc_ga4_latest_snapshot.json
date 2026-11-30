@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-24T15:12:19.686Z",
+  "capturedAt": "2026-11-30T17:55:14.827Z",
   "gscRows": [
     {
       "keys": [
@@ -937,10 +937,10 @@
   "gscProperty": "https://printswithpassion.com/",
   "ga4PropertyId": "363520144",
   "storewideSummary": {
-    "impressions28d": 218,
-    "clicks28d": 8,
-    "ctr28d": 0.0367,
-    "averagePosition28d": 37.83,
+    "impressions28d": 207,
+    "clicks28d": 6,
+    "ctr28d": 0.029,
+    "averagePosition28d": 44.56,
     "indexedUrls": 1148,
     "notIndexedUrls": 24120,
     "ga4OrganicSessions28d": 412,
@@ -958,9 +958,9 @@
     "blockedByRobotsTxt": 24880,
     "notFound404": 6899,
     "indexedThoughBlockedByRobotsTxt": 101,
-    "clicks7d": 5,
-    "impressions7d": 59,
-    "averagePosition7d": 48.69,
+    "clicks7d": 0,
+    "impressions7d": 66,
+    "averagePosition7d": 48.67,
     "activeCatalogSize": 1500,
     "publishedBuyerGuides": 25
   },
@@ -970,7 +970,7 @@
       "clicks28d": 3,
       "ctr": 0.0326,
       "averagePosition": 16.8,
-      "ga4Views28d": 82,
+      "ga4Views28d": 154,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -994,14 +994,14 @@
       }
     },
     "/collections/japanese-anime-desk-mats": {
-      "impressions28d": 3,
+      "impressions28d": 4,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 49.67,
-      "ga4Views28d": 54,
-      "ga4AddToCarts28d": 5,
-      "ga4Purchases28d": 1,
-      "ga4RevenueGbp28d": 39.99,
+      "averagePosition": 47.25,
+      "ga4Views28d": 12,
+      "ga4AddToCarts28d": 0,
+      "ga4Purchases28d": 0,
+      "ga4RevenueGbp28d": 0,
       "urlInspection": {
         "inspectedAt": "2026-11-14T16:57:13.773Z",
         "verdict": "PASS",
@@ -1024,7 +1024,7 @@
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 66.17,
-      "ga4Views28d": 31,
+      "ga4Views28d": 32,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1050,7 +1050,7 @@
       "clicks28d": 2,
       "ctr": 0.0253,
       "averagePosition": 21.4,
-      "ga4Views28d": 306,
+      "ga4Views28d": 395,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1078,7 +1078,7 @@
       "clicks28d": 1,
       "ctr": 0.0256,
       "averagePosition": 14.2,
-      "ga4Views28d": 60,
+      "ga4Views28d": 64,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1287,10 +1287,10 @@
       }
     },
     "/en-us": {
-      "impressions28d": 13,
-      "clicks28d": 2,
-      "ctr": 0.1538,
-      "averagePosition": 21.46,
+      "impressions28d": 8,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 33.38,
       "ga4Views28d": 50,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
@@ -1334,11 +1334,11 @@
       }
     },
     "/": {
-      "impressions28d": 36,
+      "impressions28d": 42,
       "clicks28d": 2,
-      "ctr": 0.0556,
-      "averagePosition": 13.56,
-      "ga4Views28d": 512,
+      "ctr": 0.0476,
+      "averagePosition": 11.55,
+      "ga4Views28d": 523,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1433,7 +1433,7 @@
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 2,
-      "ga4Views28d": 17,
+      "ga4Views28d": 19,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1462,7 +1462,7 @@
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 9,
-      "ga4Views28d": 215,
+      "ga4Views28d": 264,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1533,10 +1533,10 @@
       }
     },
     "/collections/clothing": {
-      "impressions28d": 9,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 5.44,
+      "averagePosition": 6.4,
       "urlInspection": {
         "inspectedAt": "2026-11-16T14:23:17.455Z",
         "verdict": "PASS",
@@ -1555,7 +1555,7 @@
           "/it-it/collections/clothing"
         ]
       },
-      "ga4Views28d": 9,
+      "ga4Views28d": 10,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0
@@ -1583,10 +1583,10 @@
       }
     },
     "/collections/dog-collars": {
-      "impressions28d": 10,
+      "impressions28d": 7,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 66.4,
+      "averagePosition": 65,
       "urlInspection": {
         "inspectedAt": "2026-11-16T14:23:24.157Z",
         "verdict": "PASS",
@@ -1605,10 +1605,10 @@
       }
     },
     "/collections/duffle-bags": {
-      "impressions28d": 10,
+      "impressions28d": 16,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 47.5,
+      "averagePosition": 64.56,
       "urlInspection": {
         "inspectedAt": "2026-11-16T14:23:30.677Z",
         "verdict": "PASS",
@@ -1632,7 +1632,7 @@
       "clicks28d": 3,
       "ctr": 0.6,
       "averagePosition": 173.2,
-      "ga4Views28d": 119,
+      "ga4Views28d": 185,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
@@ -1656,10 +1656,10 @@
       }
     },
     "/collections/laundry-bags": {
-      "impressions28d": 3,
+      "impressions28d": 2,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 79.67,
+      "averagePosition": 87.5,
       "urlInspection": {
         "inspectedAt": "2026-11-17T13:45:25.153Z",
         "verdict": "NEUTRAL",
@@ -1703,10 +1703,10 @@
       }
     },
     "/collections/phone-cases": {
-      "impressions28d": 9,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 2.89,
+      "averagePosition": 3.4,
       "urlInspection": {
         "inspectedAt": "2026-11-17T13:45:38.554Z",
         "verdict": "PASS",
@@ -1726,10 +1726,10 @@
       }
     },
     "/collections/plush-blankets": {
-      "impressions28d": 4,
+      "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 7,
+      "averagePosition": 5,
       "urlInspection": {
         "inspectedAt": "2026-11-17T13:45:45.128Z",
         "verdict": "NEUTRAL",
@@ -1840,10 +1840,10 @@
       }
     },
     "/de-at/products/jack-nichiolson-gallery-wrapped-stretched-canvas-wall-art-24-16": {
-      "impressions28d": 7,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 45.43,
+      "averagePosition": 45.4,
       "urlInspection": {
         "inspectedAt": "2026-11-17T13:46:18.522Z",
         "verdict": "PASS",
@@ -1903,10 +1903,10 @@
       }
     },
     "/de-ch/pages/size-guide": {
-      "impressions28d": 5,
+      "impressions28d": 3,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 60,
+      "averagePosition": 60.67,
       "urlInspection": {
         "inspectedAt": "2026-11-17T13:46:38.539Z",
         "verdict": "PASS",
@@ -2774,10 +2774,10 @@
       }
     },
     "/en-fr/products/winston-churchill-cigar-tee-shirt": {
-      "impressions28d": 2,
+      "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 41,
+      "averagePosition": 79,
       "urlInspection": {
         "inspectedAt": "2026-11-20T13:32:13.672Z",
         "verdict": "PASS",
@@ -2814,7 +2814,7 @@
       }
     },
     "/en-gr/products/mountain-nightscape-gallery-wrapped-stretched-canvas-wall-art-24-16": {
-      "impressions28d": 4,
+      "impressions28d": 2,
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 66
@@ -3339,10 +3339,10 @@
       }
     },
     "/pages/delivery-return": {
-      "impressions28d": 9,
+      "impressions28d": 5,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 4.33,
+      "averagePosition": 5.2,
       "urlInspection": {
         "inspectedAt": "2026-11-14T16:57:07.365Z",
         "verdict": "PASS",
@@ -4118,10 +4118,10 @@
       }
     },
     "/products/legendary-messi-dribble-mouse-pad": {
-      "impressions28d": 4,
+      "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 8.25,
+      "averagePosition": 6,
       "urlInspection": {
         "inspectedAt": "2026-11-24T15:12:12.466Z",
         "verdict": "PASS",
@@ -4161,91 +4161,306 @@
       "impressions28d": 2,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 2
+      "averagePosition": 2,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:53:43.341Z",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-09-21T12:26:14Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/leos-legendary-cap-lionel-messi-signature-collection",
+        "userCanonical": "https://printswithpassion.com/products/leos-legendary-cap-lionel-messi-signature-collection",
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/products/leos-legendary-cap-lionel-messi-signature-collection?_pos=4&_sid=7ae5ccd58&_ss=r&variant=54935255089525"
+        ]
+      }
     },
     "/products/lion-king-hoodie-hyper-realism-elegance": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 3
+      "averagePosition": 3,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:53:49.963Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-06-25T03:53:24Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/lion-king-hoodie-hyper-realism-elegance",
+        "userCanonical": "https://printswithpassion.com/products/lion-king-hoodie-hyper-realism-elegance",
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/de-de/products/lion-king-hoodie-hyper-realism-elegance?_pos=2537&_sid=daaedc719&_ss=r&variant=54968034132341",
+          "/collections/all/hoodies?page=62"
+        ]
+      }
     },
     "/products/liquid-metal-silver-waves-hoodie": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 2
+      "averagePosition": 2,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:53:56.547Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/logan-paul-legendary-coffee-mug": {
       "impressions28d": 2,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 11
+      "averagePosition": 11,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:02.858Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "Not found (404)",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "2026-11-19T16:44:57Z",
+        "pageFetchState": "NOT_FOUND",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/products/logan-paul-legendary-coffee-mug?_pos=180&_sid=5be703107&_ss=r",
+          "/en-es/products/logan-paul-legendary-coffee-mug?_pos=6&_sid=8b1c0a2d4&_ss=r"
+        ]
+      }
     },
     "/products/luxurious-krissy-lynn-bed-cover": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 10
+      "averagePosition": 10,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:09.487Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "Not found (404)",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "2026-11-06T08:27:23Z",
+        "pageFetchState": "NOT_FOUND",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/products/luxurious-krissy-lynn-bed-cover?_pos=39&_sid=d68eef87c&_ss=r",
+          "/de-de/products/luxurious-krissy-lynn-bed-cover"
+        ]
+      }
     },
     "/products/making-it-ideal-for-all-seasons-makes-a-great-gift-for-any-occasion": {
       "impressions28d": 3,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 3.67
+      "averagePosition": 3.67,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:15.815Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/maui-island-paradise-baseball-cap": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 2
+      "averagePosition": 2,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:22.372Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/megan-fox-graphic-unisex-college-hoodie": {
       "impressions28d": 2,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 7
+      "averagePosition": 7,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:28.675Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 10
+      "averagePosition": 10,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:35.468Z",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-07-24T06:43:30Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art",
+        "userCanonical": "https://printswithpassion.com/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art",
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/moody-sunrise-hoodie-fujifilm-collection": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 1
+      "averagePosition": 1,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:41.896Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-08T13:45:31Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/moody-sunrise-hoodie-fujifilm-collection",
+        "userCanonical": "https://printswithpassion.com/products/moody-sunrise-hoodie-fujifilm-collection",
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/products/moody-sunrise-hoodie-fujifilm-collection?_pos=653&_sid=57e8764e3&_ss=r",
+          "/products/moody-sunrise-hoodie-fujifilm-collection?variant=54967706190197&country=GB&currency=GBP"
+        ]
+      }
     },
     "/products/prehistoric-dominion-the-mighty-t-rex-roars": {
       "impressions28d": 7,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 10
+      "averagePosition": 10,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:48.447Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-20T05:19:11Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/prehistoric-dominion-the-mighty-t-rex-roars",
+        "userCanonical": "https://printswithpassion.com/products/prehistoric-dominion-the-mighty-t-rex-roars",
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/products/prehistoric-dominion-the-mighty-t-rex-roars?_pos=313&_sid=b82b29277&_ss=r",
+          "/products/prehistoric-dominion-the-mighty-t-rex-roars?variant=48344523309367&currency=GBP"
+        ]
+      }
     },
     "/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 45
+      "averagePosition": 45,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:54:54.819Z",
+        "verdict": "PASS",
+        "coverageState": "Submitted and indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-28T08:55:03Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16",
+        "userCanonical": "https://printswithpassion.com/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16",
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/race-day-retro-michael-schumacher-baseball-cap": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 1
+      "averagePosition": 1,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:55:01.208Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/repeating-pattern-various-wildflowers-vector-illustrat-graphic-unisex-softstyle-t-shirt": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 1
+      "averagePosition": 1,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:55:07.578Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+        "googleCanonical": null,
+        "userCanonical": null,
+        "canonicalOverride": false,
+        "referringUrls": []
+      }
     },
     "/products/rihanna-watercolor-dreams-cap": {
       "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 4
+      "averagePosition": 4,
+      "urlInspection": {
+        "inspectedAt": "2026-11-30T17:55:13.990Z",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "robotsTxtState": "ALLOWED",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-07-27T19:23:58Z",
+        "pageFetchState": "SUCCESSFUL",
+        "googleCanonical": "https://printswithpassion.com/products/rihanna-watercolor-dreams-cap",
+        "userCanonical": "https://printswithpassion.com/products/rihanna-watercolor-dreams-cap",
+        "canonicalOverride": false,
+        "referringUrls": [
+          "/products/rihanna-watercolor-dreams-cap?_pos=149&_sid=ba8501fe4&_ss=r",
+          "/en-cy/products/rihanna-watercolor-dreams-cap?_pos=779&_sid=cd225af05&_ss=r"
+        ]
+      }
     },
     "/products/serpent-coiled-around-burning-sun-graphic-unisex-college-hoodie": {
       "impressions28d": 1,
@@ -4278,16 +4493,16 @@
       "averagePosition": 10
     },
     "/products/sossusvlei-sand-dunes-round-rug": {
-      "impressions28d": 2,
+      "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 8.5
+      "averagePosition": 7
     },
     "/products/sossusvlei-sandstorm-round-rug": {
-      "impressions28d": 5,
+      "impressions28d": 1,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 5.6
+      "averagePosition": 4
     },
     "/products/speed-demon-lamborghini-cap": {
       "impressions28d": 1,
@@ -4342,7 +4557,7 @@
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 1,
-      "ga4Views28d": 63,
+      "ga4Views28d": 65,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0
@@ -4442,7 +4657,7 @@
           "/products/and-gold-abstract-design-that-will-make-you-stand-out-on-the-beach-whether-youre-lounging-by-the-pool-or-catching-some-waves-in-the-ocean?variant=55127866802549&country=GB&currency=GBP"
         ]
       },
-      "ga4Views28d": 216,
+      "ga4Views28d": 249,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0
@@ -4467,7 +4682,7 @@
           "/"
         ]
       },
-      "ga4Views28d": 166,
+      "ga4Views28d": 285,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0
@@ -4521,7 +4736,7 @@
           "/pages/desk-setup-hardware-compatibility-guide"
         ]
       },
-      "ga4Views28d": 110,
+      "ga4Views28d": 122,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0
@@ -4650,14 +4865,14 @@
           "/pages/trade-and-bulk-orders"
         ]
       },
-      "ga4Views28d": 150,
+      "ga4Views28d": 153,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0,
-      "impressions28d": 4,
+      "impressions28d": 17,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 75.25
+      "averagePosition": 83.35
     },
     "/collections/botanical-floral-coastal-canvas-wall-art": {
       "urlInspection": {
@@ -5106,7 +5321,11 @@
         "userCanonical": null,
         "canonicalOverride": false,
         "referringUrls": []
-      }
+      },
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 38
     },
     "/collections/celestial-space-moon-bath-mats": {
       "urlInspection": {
@@ -5268,10 +5487,10 @@
           "/collections/nature-mountain-cabin-throw-blankets"
         ]
       },
-      "impressions28d": 2,
+      "impressions28d": 3,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 26
+      "averagePosition": 44.67
     },
     "/collections/japanese-ukiyo-e-graphic-hoodies": {
       "urlInspection": {
@@ -5352,10 +5571,10 @@
       "averagePosition": 2
     },
     "/blogs/news/throw-blanket-size-guide-uk-small-medium-large-compared": {
-      "impressions28d": 1,
+      "impressions28d": 3,
       "clicks28d": 0,
       "ctr": 0,
-      "averagePosition": 80
+      "averagePosition": 77.33
     },
     "/pages/vip-loyalty-program": {
       "impressions28d": 2,
@@ -5446,7 +5665,7 @@
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 2,
-      "ga4Views28d": 15,
+      "ga4Views28d": 16,
       "ga4AddToCarts28d": 0,
       "ga4Purchases28d": 0,
       "ga4RevenueGbp28d": 0
@@ -5456,94 +5675,159 @@
       "clicks28d": 0,
       "ctr": 0,
       "averagePosition": 1
+    },
+    "/blogs/news/the-top-10-most-powerful-dc-super-villains-ranked-explained": {
+      "impressions28d": 2,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 2
+    },
+    "/collections/animals-wildlife": {
+      "impressions28d": 3,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 72,
+      "ga4Views28d": 13,
+      "ga4AddToCarts28d": 0,
+      "ga4Purchases28d": 0,
+      "ga4RevenueGbp28d": 0
+    },
+    "/collections/fantasy-mythology": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 87
+    },
+    "/products/anakin-skywalker-turned-dark-side": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 32
+    },
+    "/products/geometric-fox-with-angular-lines-graphic-unisex-college-hoodie": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 2
+    },
+    "/products/mitch-biank-pixel-art-depiction-ultra-plush-coral-fleece-throw-blanket": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 2
+    },
+    "/products/mocha-mousse-color-using-biom-gallery-wrapped-stretched-canvas-wall-art-24": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 80
+    },
+    "/products/retro-camper-van-light-blue-graphic-unisex-college-hoodie": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 1
+    },
+    "/products/steampunk-airship-in-the-sky-graphic-unisex-college-hoodie": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 3
+    },
+    "/products/urban-graffiti-seamless-pattern-bright-graphic-unisex-softstyle-t-shirt": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 1
+    },
+    "/products/urban-graffiti-seamless-pattern-bright-neon-graphic-unisex-softstyle-t-shirt": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 3
+    },
+    "/products/woman-in-swimming-pool-on-roof-luxury-memory-foam-bath-mat": {
+      "impressions28d": 1,
+      "clicks28d": 0,
+      "ctr": 0,
+      "averagePosition": 4
     }
   },
   "urlInspectionHealth": {
-    "lastRunAt": "2026-11-24T15:12:19.002Z",
-    "cursor": 195,
+    "lastRunAt": "2026-11-30T17:55:13.990Z",
+    "cursor": 210,
     "batchSize": 15,
     "totalInspected": 15,
     "submittedAndIndexedCount": 3,
     "discoveredNotIndexedCount": 0,
-    "crawledNotIndexedCount": 6,
-    "urlUnknownCount": 4,
+    "crawledNotIndexedCount": 4,
+    "urlUnknownCount": 6,
     "otherCount": 2,
     "errorCount": 0,
     "canonicalOverridesCount": 0,
     "indexedRatio": 0.2,
     "indexedRatioDisplay": "20.0%",
     "coverageBreakdown": {
-      "Crawled - currently not indexed": 6,
       "Submitted and indexed": 3,
-      "Not found (404)": 1,
-      "URL is unknown to Google": 4,
-      "Page with redirect": 1
+      "Crawled - currently not indexed": 4,
+      "URL is unknown to Google": 6,
+      "Not found (404)": 2
     },
     "canonicalOverrides": [],
     "batchResults": [
       {
-        "url": "https://printswithpassion.com/products/digital-eclipse-cyber-city-t-shirt",
-        "path": "/products/digital-eclipse-cyber-city-t-shirt",
-        "verdict": "NEUTRAL",
-        "coverageState": "Crawled - currently not indexed",
-        "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-07-12T13:04:11Z",
-        "googleCanonical": "https://printswithpassion.com/products/digital-eclipse-cyber-city-t-shirt",
-        "userCanonical": "https://printswithpassion.com/products/digital-eclipse-cyber-city-t-shirt"
-      },
-      {
-        "url": "https://printswithpassion.com/products/discover-fijis-dazzling-underwater-treasures",
-        "path": "/products/discover-fijis-dazzling-underwater-treasures",
+        "url": "https://printswithpassion.com/products/leos-legendary-cap-lionel-messi-signature-collection",
+        "path": "/products/leos-legendary-cap-lionel-messi-signature-collection",
         "verdict": "PASS",
         "coverageState": "Submitted and indexed",
         "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-08-30T13:29:01Z",
-        "googleCanonical": "https://printswithpassion.com/products/discover-fijis-dazzling-underwater-treasures",
-        "userCanonical": "https://printswithpassion.com/products/discover-fijis-dazzling-underwater-treasures"
+        "lastCrawlTime": "2026-09-21T12:26:14Z",
+        "googleCanonical": "https://printswithpassion.com/products/leos-legendary-cap-lionel-messi-signature-collection",
+        "userCanonical": "https://printswithpassion.com/products/leos-legendary-cap-lionel-messi-signature-collection"
       },
       {
-        "url": "https://printswithpassion.com/products/endless-desert-road-sign-t-shirt",
-        "path": "/products/endless-desert-road-sign-t-shirt",
+        "url": "https://printswithpassion.com/products/lion-king-hoodie-hyper-realism-elegance",
+        "path": "/products/lion-king-hoodie-hyper-realism-elegance",
         "verdict": "NEUTRAL",
         "coverageState": "Crawled - currently not indexed",
         "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-10-05T08:02:09Z",
-        "googleCanonical": "https://printswithpassion.com/products/endless-desert-road-sign-t-shirt",
-        "userCanonical": "https://printswithpassion.com/products/endless-desert-road-sign-t-shirt"
+        "lastCrawlTime": "2026-06-25T03:53:24Z",
+        "googleCanonical": "https://printswithpassion.com/products/lion-king-hoodie-hyper-realism-elegance",
+        "userCanonical": "https://printswithpassion.com/products/lion-king-hoodie-hyper-realism-elegance"
       },
       {
-        "url": "https://printswithpassion.com/products/explorers-amazon-adventure-baseball-cap",
-        "path": "/products/explorers-amazon-adventure-baseball-cap",
+        "url": "https://printswithpassion.com/products/liquid-metal-silver-waves-hoodie",
+        "path": "/products/liquid-metal-silver-waves-hoodie",
         "verdict": "NEUTRAL",
-        "coverageState": "Crawled - currently not indexed",
-        "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-09-22T22:09:04Z",
-        "googleCanonical": "https://printswithpassion.com/products/explorers-amazon-adventure-baseball-cap",
-        "userCanonical": "https://printswithpassion.com/products/explorers-amazon-adventure-baseball-cap"
+        "coverageState": "URL is unknown to Google",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "googleCanonical": null,
+        "userCanonical": null
       },
       {
-        "url": "https://printswithpassion.com/products/forest-wind-spirits-tshirt-nature",
-        "path": "/products/forest-wind-spirits-tshirt-nature",
-        "verdict": "NEUTRAL",
-        "coverageState": "Crawled - currently not indexed",
-        "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-09-09T04:54:07Z",
-        "googleCanonical": "https://printswithpassion.com/products/forest-wind-spirits-tshirt-nature",
-        "userCanonical": "https://printswithpassion.com/products/forest-wind-spirits-tshirt-nature"
-      },
-      {
-        "url": "https://printswithpassion.com/products/free-spirits-flight-a-bohemian-feather-rhapsody",
-        "path": "/products/free-spirits-flight-a-bohemian-feather-rhapsody",
+        "url": "https://printswithpassion.com/products/logan-paul-legendary-coffee-mug",
+        "path": "/products/logan-paul-legendary-coffee-mug",
         "verdict": "NEUTRAL",
         "coverageState": "Not found (404)",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": "2026-11-24T09:03:20Z",
+        "lastCrawlTime": "2026-11-19T16:44:57Z",
         "googleCanonical": null,
         "userCanonical": null
       },
       {
-        "url": "https://printswithpassion.com/products/galapagos-explorer-baseball-cap",
-        "path": "/products/galapagos-explorer-baseball-cap",
+        "url": "https://printswithpassion.com/products/luxurious-krissy-lynn-bed-cover",
+        "path": "/products/luxurious-krissy-lynn-bed-cover",
+        "verdict": "NEUTRAL",
+        "coverageState": "Not found (404)",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "2026-11-06T08:27:23Z",
+        "googleCanonical": null,
+        "userCanonical": null
+      },
+      {
+        "url": "https://printswithpassion.com/products/making-it-ideal-for-all-seasons-makes-a-great-gift-for-any-occasion",
+        "path": "/products/making-it-ideal-for-all-seasons-makes-a-great-gift-for-any-occasion",
         "verdict": "NEUTRAL",
         "coverageState": "URL is unknown to Google",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
@@ -5552,38 +5836,8 @@
         "userCanonical": null
       },
       {
-        "url": "https://printswithpassion.com/products/george-michael-neon-dreams-watercolor-cap",
-        "path": "/products/george-michael-neon-dreams-watercolor-cap",
-        "verdict": "NEUTRAL",
-        "coverageState": "Crawled - currently not indexed",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": "2026-09-04T17:17:56Z",
-        "googleCanonical": null,
-        "userCanonical": null
-      },
-      {
-        "url": "https://printswithpassion.com/products/green-lantern-graphic-unisex-college-hoodie",
-        "path": "/products/green-lantern-graphic-unisex-college-hoodie",
-        "verdict": "NEUTRAL",
-        "coverageState": "Page with redirect",
-        "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-11-09T13:10:31Z",
-        "googleCanonical": "https://printswithpassion.com/collections/hoodies",
-        "userCanonical": "https://printswithpassion.com/collections/hoodies"
-      },
-      {
-        "url": "https://printswithpassion.com/products/green-skull-biohazard-hoodie-toxic-chic",
-        "path": "/products/green-skull-biohazard-hoodie-toxic-chic",
-        "verdict": "NEUTRAL",
-        "coverageState": "Crawled - currently not indexed",
-        "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-08-08T23:43:18Z",
-        "googleCanonical": "https://printswithpassion.com/products/green-skull-biohazard-hoodie-toxic-chic",
-        "userCanonical": "https://printswithpassion.com/products/green-skull-biohazard-hoodie-toxic-chic"
-      },
-      {
-        "url": "https://printswithpassion.com/products/katara",
-        "path": "/products/katara",
+        "url": "https://printswithpassion.com/products/maui-island-paradise-baseball-cap",
+        "path": "/products/maui-island-paradise-baseball-cap",
         "verdict": "NEUTRAL",
         "coverageState": "URL is unknown to Google",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
@@ -5592,44 +5846,84 @@
         "userCanonical": null
       },
       {
-        "url": "https://printswithpassion.com/products/king-mufasa-majestic-lion-portrait",
-        "path": "/products/king-mufasa-majestic-lion-portrait",
+        "url": "https://printswithpassion.com/products/megan-fox-graphic-unisex-college-hoodie",
+        "path": "/products/megan-fox-graphic-unisex-college-hoodie",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "googleCanonical": null,
+        "userCanonical": null
+      },
+      {
+        "url": "https://printswithpassion.com/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art",
+        "path": "/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art",
         "verdict": "PASS",
         "coverageState": "Submitted and indexed",
         "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-09-30T19:59:11Z",
-        "googleCanonical": "https://printswithpassion.com/products/king-mufasa-majestic-lion-portrait",
-        "userCanonical": "https://printswithpassion.com/products/king-mufasa-majestic-lion-portrait"
+        "lastCrawlTime": "2026-07-24T06:43:30Z",
+        "googleCanonical": "https://printswithpassion.com/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art",
+        "userCanonical": "https://printswithpassion.com/products/mongolian-gerbil-mouse-pad-adorable-gerbil-art"
       },
       {
-        "url": "https://printswithpassion.com/products/kylie-jenner-graphic-unisex-college-hoodie",
-        "path": "/products/kylie-jenner-graphic-unisex-college-hoodie",
+        "url": "https://printswithpassion.com/products/moody-sunrise-hoodie-fujifilm-collection",
+        "path": "/products/moody-sunrise-hoodie-fujifilm-collection",
         "verdict": "NEUTRAL",
-        "coverageState": "URL is unknown to Google",
-        "indexingState": "INDEXING_STATE_UNSPECIFIED",
-        "lastCrawlTime": "NEVER",
-        "googleCanonical": null,
-        "userCanonical": null
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-08T13:45:31Z",
+        "googleCanonical": "https://printswithpassion.com/products/moody-sunrise-hoodie-fujifilm-collection",
+        "userCanonical": "https://printswithpassion.com/products/moody-sunrise-hoodie-fujifilm-collection"
       },
       {
-        "url": "https://printswithpassion.com/products/legendary-messi-dribble-mouse-pad",
-        "path": "/products/legendary-messi-dribble-mouse-pad",
+        "url": "https://printswithpassion.com/products/prehistoric-dominion-the-mighty-t-rex-roars",
+        "path": "/products/prehistoric-dominion-the-mighty-t-rex-roars",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-10-20T05:19:11Z",
+        "googleCanonical": "https://printswithpassion.com/products/prehistoric-dominion-the-mighty-t-rex-roars",
+        "userCanonical": "https://printswithpassion.com/products/prehistoric-dominion-the-mighty-t-rex-roars"
+      },
+      {
+        "url": "https://printswithpassion.com/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16",
+        "path": "/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16",
         "verdict": "PASS",
         "coverageState": "Submitted and indexed",
         "indexingState": "INDEXING_ALLOWED",
-        "lastCrawlTime": "2026-10-05T17:24:39Z",
-        "googleCanonical": "https://printswithpassion.com/products/legendary-messi-dribble-mouse-pad",
-        "userCanonical": "https://printswithpassion.com/products/legendary-messi-dribble-mouse-pad"
+        "lastCrawlTime": "2026-10-28T08:55:03Z",
+        "googleCanonical": "https://printswithpassion.com/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16",
+        "userCanonical": "https://printswithpassion.com/products/pyramids-of-giza-egypt-gallery-wrapped-stretched-canvas-wall-art-24-16"
       },
       {
-        "url": "https://printswithpassion.com/products/leonardo-da-vinci-in-his-renaissance-graphic-unisex-softstyle-t-shirt",
-        "path": "/products/leonardo-da-vinci-in-his-renaissance-graphic-unisex-softstyle-t-shirt",
+        "url": "https://printswithpassion.com/products/race-day-retro-michael-schumacher-baseball-cap",
+        "path": "/products/race-day-retro-michael-schumacher-baseball-cap",
         "verdict": "NEUTRAL",
         "coverageState": "URL is unknown to Google",
         "indexingState": "INDEXING_STATE_UNSPECIFIED",
         "lastCrawlTime": "NEVER",
         "googleCanonical": null,
         "userCanonical": null
+      },
+      {
+        "url": "https://printswithpassion.com/products/repeating-pattern-various-wildflowers-vector-illustrat-graphic-unisex-softstyle-t-shirt",
+        "path": "/products/repeating-pattern-various-wildflowers-vector-illustrat-graphic-unisex-softstyle-t-shirt",
+        "verdict": "NEUTRAL",
+        "coverageState": "URL is unknown to Google",
+        "indexingState": "INDEXING_STATE_UNSPECIFIED",
+        "lastCrawlTime": "NEVER",
+        "googleCanonical": null,
+        "userCanonical": null
+      },
+      {
+        "url": "https://printswithpassion.com/products/rihanna-watercolor-dreams-cap",
+        "path": "/products/rihanna-watercolor-dreams-cap",
+        "verdict": "NEUTRAL",
+        "coverageState": "Crawled - currently not indexed",
+        "indexingState": "INDEXING_ALLOWED",
+        "lastCrawlTime": "2026-07-27T19:23:58Z",
+        "googleCanonical": "https://printswithpassion.com/products/rihanna-watercolor-dreams-cap",
+        "userCanonical": "https://printswithpassion.com/products/rihanna-watercolor-dreams-cap"
       }
     ]
   }

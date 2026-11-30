@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "version": "2.1.0-closed-loop",
-  "updatedAt": "2026-11-23T16:57:39.497Z",
+  "updatedAt": "2026-11-30T17:55:22.411Z",
   "trackingCadence": "bi-weekly",
   "storeDomain": "https://printswithpassion.com",
   "storewideMetrics": {
@@ -81,22 +81,30 @@
           "ctr": 0.0326,
           "averagePosition": 16.8,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 92,
+          "clicks28d": 3,
+          "ctr": 0.0326,
+          "averagePosition": 16.8,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 92,
         "clicks28d": 3,
         "ctr": 0.0326,
         "averagePosition": 16.8,
-        "ga4Views28d": 68,
+        "ga4Views28d": 154,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Climbing (Pos 16–25)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-001-BASELINE",
@@ -111,7 +119,7 @@
             "averagePosition": 18.4
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -146,7 +154,7 @@
             "ga4Purchases28d": 2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -180,9 +188,22 @@
             "ga4AddToCarts28d": 0,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 92,
+            "clicks28d": 3,
+            "ctr": 0.0326,
+            "averagePosition": 16.8,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:37.533Z",
@@ -256,22 +277,30 @@
           "ctr": 0.0326,
           "averagePosition": 16.8,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 92,
+          "clicks28d": 3,
+          "ctr": 0.0326,
+          "averagePosition": 16.8,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 92,
         "clicks28d": 3,
         "ctr": 0.0326,
         "averagePosition": 16.8,
-        "ga4Views28d": 68,
+        "ga4Views28d": 154,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Climbing (Pos 16–25)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-002-BASELINE",
@@ -286,7 +315,7 @@
             "averagePosition": 16.2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -321,7 +350,7 @@
             "ga4Purchases28d": 2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -355,9 +384,22 @@
             "ga4AddToCarts28d": 0,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 92,
+            "clicks28d": 3,
+            "ctr": 0.0326,
+            "averagePosition": 16.8,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:37.533Z",
@@ -431,11 +473,19 @@
           "ctr": 0.0741,
           "averagePosition": 9.6,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 54,
+          "clicks28d": 4,
+          "ctr": 0.0741,
+          "averagePosition": 9.6,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 54,
         "clicks28d": 4,
         "ctr": 0.0741,
@@ -461,7 +511,7 @@
             "averagePosition": 11.2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 54,
             "clicks28d": 4,
             "ctr": 0.0741,
@@ -496,7 +546,7 @@
             "ga4Purchases28d": 1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 54,
             "clicks28d": 4,
             "ctr": 0.0741,
@@ -511,11 +561,33 @@
             "deltaImpressions28d": 0
           },
           "verdict": "HOLD — Accumulating Impressions"
+        },
+        {
+          "eventId": "EVT-KW-003-20583",
+          "timestamp": "2026-11-30T17:55:20.583Z",
+          "changeType": "TITLE_META_CTR_REWRITE",
+          "summary": "Strike-Zone Buyer Guide (Pos 9.6) summary/CTR upgrade for \"desk mat for ikea karlby\"",
+          "previousTitle": "Best Desk Setup Accessories for IKEA Karlby & Lagkapten Desks UK",
+          "newTitle": "Best Desk Setup Accessories for IKEA Karlby & Lagkapten Desks UK",
+          "previousMeta": "Complete 2026 UK sizing and styling guide for IKEA Karlby (186×63 cm &amp; 246×63 cm), IKEA Lagkapten (120×60 cm &amp; 140×60 cm), Mittzon, and Secretlab Magnus Pro desks—comparing 60×35 cm XL vs 80×40 cm XXL extended desk mats, keyboard layouts, and above-desk canvas wall art.",
+          "newMeta": "Desk Mat For Ikea Karlby engineered with a 4mm high-density natural rubber base, 360° anti-fray stitched edges & micro-woven cloth in 90×40cm, 80×30cm & 60×35",
+          "preChangeSnapshot": {
+            "recordedAt": "2026-11-30",
+            "impressions28d": 54,
+            "clicks28d": 4,
+            "ctr": 0.0741,
+            "averagePosition": 9.6,
+            "ga4AddToCarts28d": 2,
+            "ga4Purchases28d": 1
+          },
+          "postChangeSnapshot": null,
+          "attributionDelta": null,
+          "verdict": "PENDING_7D_WINDOW"
         }
       ],
-      "lastModifiedAt": "2026-11-09T03:37:35.204Z",
+      "lastModifiedAt": "2026-11-30T17:55:20.583Z",
       "lastModifiedType": "TITLE_META_CTR_REWRITE",
-      "lastTitleChangeAt": "2026-11-09T03:37:35.204Z"
+      "lastTitleChangeAt": "2026-11-30T17:55:20.583Z"
     },
     {
       "id": "KW-004",
@@ -583,11 +655,19 @@
           "ctr": 0.0556,
           "averagePosition": 8.2,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 108,
+          "clicks28d": 6,
+          "ctr": 0.0556,
+          "averagePosition": 8.2,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 108,
         "clicks28d": 6,
         "ctr": 0.0556,
@@ -598,7 +678,7 @@
         "ga4RevenueGbp28d": 63.98
       },
       "strikeZoneStatus": "Page-1 Winner (Pos 4–10 Strike-Zone)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-004-BASELINE",
@@ -613,7 +693,7 @@
             "averagePosition": 9.8
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 108,
             "clicks28d": 6,
             "ctr": 0.0556,
@@ -648,7 +728,7 @@
             "ga4Purchases28d": 1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 108,
             "clicks28d": 6,
             "ctr": 0.0556,
@@ -682,9 +762,22 @@
             "ga4AddToCarts28d": 3,
             "ga4Purchases28d": 1
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 108,
+            "clicks28d": 6,
+            "ctr": 0.0556,
+            "averagePosition": 8.2,
+            "ga4AddToCarts28d": 3,
+            "ga4Purchases28d": 1
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:36.927Z",
@@ -758,19 +851,27 @@
           "ctr": 0,
           "averagePosition": 49.67,
           "notes": "Early Indexing (>Pos 25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 4,
+          "clicks28d": 0,
+          "ctr": 0,
+          "averagePosition": 47.25,
+          "notes": "Early Indexing (>Pos 25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
-        "impressions28d": 3,
+        "checkedAt": "2026-11-30",
+        "impressions28d": 4,
         "clicks28d": 0,
         "ctr": 0,
-        "averagePosition": 49.67,
-        "ga4Views28d": 54,
-        "ga4AddToCarts28d": 5,
-        "ga4Purchases28d": 1,
-        "ga4RevenueGbp28d": 39.99
+        "averagePosition": 47.25,
+        "ga4Views28d": 12,
+        "ga4AddToCarts28d": 0,
+        "ga4Purchases28d": 0,
+        "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Early Indexing (>Pos 25)",
       "titleCooldownActive": false,
@@ -788,19 +889,19 @@
             "averagePosition": 14.5
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
-            "impressions28d": 3,
+            "checkedAt": "2026-11-30",
+            "impressions28d": 4,
             "clicks28d": 0,
             "ctr": 0,
-            "averagePosition": 49.67,
-            "ga4AddToCarts28d": 5,
-            "ga4Purchases28d": 1
+            "averagePosition": 47.25,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
           },
           "attributionDelta": {
-            "deltaPosition": -35.17,
+            "deltaPosition": -32.75,
             "deltaCtrBp": -263,
             "deltaClicks28d": -1,
-            "deltaImpressions28d": -35
+            "deltaImpressions28d": -34
           },
           "verdict": "ITERATE — Needs Internal Link & Spec Boost"
         },
@@ -823,19 +924,19 @@
             "ga4Purchases28d": 1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
-            "impressions28d": 3,
+            "checkedAt": "2026-11-30",
+            "impressions28d": 4,
             "clicks28d": 0,
             "ctr": 0,
-            "averagePosition": 49.67,
-            "ga4AddToCarts28d": 5,
-            "ga4Purchases28d": 1
+            "averagePosition": 47.25,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
           },
           "attributionDelta": {
-            "deltaPosition": -36.77,
+            "deltaPosition": -34.35,
             "deltaCtrBp": -435,
             "deltaClicks28d": -2,
-            "deltaImpressions28d": -43
+            "deltaImpressions28d": -42
           },
           "verdict": "ITERATE — Needs Internal Link & Spec Boost"
         }
@@ -911,22 +1012,30 @@
           "ctr": 0.0326,
           "averagePosition": 16.8,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 92,
+          "clicks28d": 3,
+          "ctr": 0.0326,
+          "averagePosition": 16.8,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 92,
         "clicks28d": 3,
         "ctr": 0.0326,
         "averagePosition": 16.8,
-        "ga4Views28d": 68,
+        "ga4Views28d": 154,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Climbing (Pos 16–25)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-006-BASELINE",
@@ -941,7 +1050,7 @@
             "averagePosition": 21
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -976,7 +1085,7 @@
             "ga4Purchases28d": 2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -1010,9 +1119,22 @@
             "ga4AddToCarts28d": 0,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 92,
+            "clicks28d": 3,
+            "ctr": 0.0326,
+            "averagePosition": 16.8,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:37.533Z",
@@ -1086,16 +1208,24 @@
           "ctr": 0.0253,
           "averagePosition": 21.4,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 79,
+          "clicks28d": 2,
+          "ctr": 0.0253,
+          "averagePosition": 21.4,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 79,
         "clicks28d": 2,
         "ctr": 0.0253,
         "averagePosition": 21.4,
-        "ga4Views28d": 283,
+        "ga4Views28d": 395,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
@@ -1116,7 +1246,7 @@
             "averagePosition": 24.5
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 79,
             "clicks28d": 2,
             "ctr": 0.0253,
@@ -1202,11 +1332,19 @@
           "ctr": 0.0492,
           "averagePosition": 10.8,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 61,
+          "clicks28d": 3,
+          "ctr": 0.0492,
+          "averagePosition": 10.8,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 61,
         "clicks28d": 3,
         "ctr": 0.0492,
@@ -1217,7 +1355,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Strike-Zone (Pos 11–15 Page-2 Top)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-008-BASELINE",
@@ -1232,7 +1370,7 @@
             "averagePosition": 12.1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 61,
             "clicks28d": 3,
             "ctr": 0.0492,
@@ -1267,7 +1405,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 61,
             "clicks28d": 3,
             "ctr": 0.0492,
@@ -1301,9 +1439,22 @@
             "ga4AddToCarts28d": 2,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 61,
+            "clicks28d": 3,
+            "ctr": 0.0492,
+            "averagePosition": 10.8,
+            "ga4AddToCarts28d": 2,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:39.497Z",
@@ -1376,11 +1527,19 @@
           "ctr": 0.0556,
           "averagePosition": 6.8,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 72,
+          "clicks28d": 4,
+          "ctr": 0.0556,
+          "averagePosition": 6.8,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 72,
         "clicks28d": 4,
         "ctr": 0.0556,
@@ -1391,7 +1550,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Page-1 Winner (Pos 4–10 Strike-Zone)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-009-BASELINE",
@@ -1406,7 +1565,7 @@
             "averagePosition": 7.4
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 72,
             "clicks28d": 4,
             "ctr": 0.0556,
@@ -1441,7 +1600,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 72,
             "clicks28d": 4,
             "ctr": 0.0556,
@@ -1475,9 +1634,22 @@
             "ga4AddToCarts28d": 1,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 72,
+            "clicks28d": 4,
+            "ctr": 0.0556,
+            "averagePosition": 6.8,
+            "ga4AddToCarts28d": 1,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:38.712Z",
@@ -1551,16 +1723,24 @@
           "ctr": 0.0256,
           "averagePosition": 14.2,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 39,
+          "clicks28d": 1,
+          "ctr": 0.0256,
+          "averagePosition": 14.2,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 39,
         "clicks28d": 1,
         "ctr": 0.0256,
         "averagePosition": 14.2,
-        "ga4Views28d": 58,
+        "ga4Views28d": 64,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
@@ -1581,7 +1761,7 @@
             "averagePosition": 15.8
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 39,
             "clicks28d": 1,
             "ctr": 0.0256,
@@ -1616,7 +1796,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 39,
             "clicks28d": 1,
             "ctr": 0.0256,
@@ -1631,11 +1811,33 @@
             "deltaImpressions28d": 0
           },
           "verdict": "HOLD — Accumulating Impressions"
+        },
+        {
+          "eventId": "EVT-KW-010-21791",
+          "timestamp": "2026-11-30T17:55:21.791Z",
+          "changeType": "TITLE_META_CTR_REWRITE",
+          "summary": "Strike-Zone (Pos 14.2) Competitor Spec Title/Meta upgrade for \"minimalist bauhaus canvas print\"",
+          "previousTitle": "Bauhaus & Minimalist Canvas Wall Art | Framed Art Prints",
+          "newTitle": "Abstract Minimalist Bauhaus Canvas Wall Art",
+          "previousMeta": "Abstract, minimalist and Bauhaus geometric canvas wall art on 340gsm cotton-poly canvas over 32mm pine frames for calm interiors. Free tracked UK delivery.",
+          "newMeta": "Shop archival framed canvas wall art (1.25\" pine bars) in Abstract Minimalist Bauhaus designs. Sized for sofa/bed width with free tracked UK delivery.",
+          "preChangeSnapshot": {
+            "recordedAt": "2026-11-30",
+            "impressions28d": 39,
+            "clicks28d": 1,
+            "ctr": 0.0256,
+            "averagePosition": 14.2,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "postChangeSnapshot": null,
+          "attributionDelta": null,
+          "verdict": "PENDING_7D_WINDOW"
         }
       ],
-      "lastModifiedAt": "2026-11-09T03:37:37.908Z",
+      "lastModifiedAt": "2026-11-30T17:55:21.791Z",
       "lastModifiedType": "TITLE_META_CTR_REWRITE",
-      "lastTitleChangeAt": "2026-11-09T03:37:37.908Z"
+      "lastTitleChangeAt": "2026-11-30T17:55:21.791Z"
     },
     {
       "id": "KW-011",
@@ -1704,11 +1906,19 @@
           "ctr": 0.0417,
           "averagePosition": 8.9,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 48,
+          "clicks28d": 2,
+          "ctr": 0.0417,
+          "averagePosition": 8.9,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 48,
         "clicks28d": 2,
         "ctr": 0.0417,
@@ -1734,7 +1944,7 @@
             "averagePosition": 8.9
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 48,
             "clicks28d": 2,
             "ctr": 0.0417,
@@ -1769,7 +1979,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 48,
             "clicks28d": 2,
             "ctr": 0.0417,
@@ -1784,11 +1994,33 @@
             "deltaImpressions28d": 0
           },
           "verdict": "HOLD — Accumulating Impressions"
+        },
+        {
+          "eventId": "EVT-KW-011-21072",
+          "timestamp": "2026-11-30T17:55:21.072Z",
+          "changeType": "TITLE_META_CTR_REWRITE",
+          "summary": "Strike-Zone Buyer Guide (Pos 8.9) summary/CTR upgrade for \"mechanical keyboard acoustics desk mat\"",
+          "previousTitle": "Mechanical Keyboard Desk Mat Sizing & Acoustic Dampening Guide",
+          "newTitle": "Mechanical Keyboard Desk Mat Sizing & Acoustic Dampening Guide",
+          "previousMeta": "Complete UK mechanical keyboard desk pad guide: Discover how desk mat thickness (3mm vs 4mm) dampens switch keystroke reverberation by up to -7 dB, compare 60%, 75%, TKL, and Full-size layouts against XL and XXL mats, and simulate your setup.",
+          "newMeta": "Mechanical Keyboard Acoustics Desk Mat engineered with a 4mm high-density natural rubber base, 360° anti-fray stitched edges & micro-woven cloth in 90×40cm, 8",
+          "preChangeSnapshot": {
+            "recordedAt": "2026-11-30",
+            "impressions28d": 48,
+            "clicks28d": 2,
+            "ctr": 0.0417,
+            "averagePosition": 8.9,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "postChangeSnapshot": null,
+          "attributionDelta": null,
+          "verdict": "PENDING_7D_WINDOW"
         }
       ],
-      "lastModifiedAt": "2026-11-09T03:37:35.658Z",
+      "lastModifiedAt": "2026-11-30T17:55:21.072Z",
       "lastModifiedType": "TITLE_META_CTR_REWRITE",
-      "lastTitleChangeAt": "2026-11-09T03:37:35.658Z"
+      "lastTitleChangeAt": "2026-11-30T17:55:21.072Z"
     },
     {
       "id": "KW-012",
@@ -1858,11 +2090,19 @@
           "ctr": 0.0494,
           "averagePosition": 9.1,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 81,
+          "clicks28d": 4,
+          "ctr": 0.0494,
+          "averagePosition": 9.1,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 81,
         "clicks28d": 4,
         "ctr": 0.0494,
@@ -1873,7 +2113,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Page-1 Winner (Pos 4–10 Strike-Zone)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-012-BASELINE",
@@ -1888,7 +2128,7 @@
             "averagePosition": 9.1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 81,
             "clicks28d": 4,
             "ctr": 0.0494,
@@ -1923,7 +2163,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 81,
             "clicks28d": 4,
             "ctr": 0.0494,
@@ -1957,9 +2197,22 @@
             "ga4AddToCarts28d": 0,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 81,
+            "clicks28d": 4,
+            "ctr": 0.0494,
+            "averagePosition": 9.1,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:38.184Z",
@@ -2033,22 +2286,30 @@
           "ctr": 0.0326,
           "averagePosition": 16.8,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 92,
+          "clicks28d": 3,
+          "ctr": 0.0326,
+          "averagePosition": 16.8,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 92,
         "clicks28d": 3,
         "ctr": 0.0326,
         "averagePosition": 16.8,
-        "ga4Views28d": 68,
+        "ga4Views28d": 154,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Climbing (Pos 16–25)",
-      "titleCooldownActive": false,
+      "titleCooldownActive": true,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-013-BASELINE",
@@ -2063,7 +2324,7 @@
             "averagePosition": 19.3
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -2098,7 +2359,7 @@
             "ga4Purchases28d": 2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 92,
             "clicks28d": 3,
             "ctr": 0.0326,
@@ -2132,9 +2393,22 @@
             "ga4AddToCarts28d": 0,
             "ga4Purchases28d": 0
           },
-          "postChangeSnapshot": null,
-          "attributionDelta": null,
-          "verdict": "PENDING_7D_WINDOW"
+          "postChangeSnapshot": {
+            "checkedAt": "2026-11-30",
+            "impressions28d": 92,
+            "clicks28d": 3,
+            "ctr": 0.0326,
+            "averagePosition": 16.8,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "attributionDelta": {
+            "deltaPosition": 0,
+            "deltaCtrBp": 0,
+            "deltaClicks28d": 0,
+            "deltaImpressions28d": 0
+          },
+          "verdict": "HOLD — Accumulating Impressions"
         }
       ],
       "lastModifiedAt": "2026-11-23T16:57:37.533Z",
@@ -2207,11 +2481,19 @@
           "ctr": 0.0278,
           "averagePosition": 11.4,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 36,
+          "clicks28d": 1,
+          "ctr": 0.0278,
+          "averagePosition": 11.4,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 36,
         "clicks28d": 1,
         "ctr": 0.0278,
@@ -2222,7 +2504,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Strike-Zone (Pos 11–15 Page-2 Top)",
-      "titleCooldownActive": true,
+      "titleCooldownActive": false,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-014-BASELINE",
@@ -2237,7 +2519,7 @@
             "averagePosition": 11.4
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 36,
             "clicks28d": 1,
             "ctr": 0.0278,
@@ -2272,7 +2554,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 36,
             "clicks28d": 1,
             "ctr": 0.0278,
@@ -2359,11 +2641,19 @@
           "ctr": 0.0357,
           "averagePosition": 13.8,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 28,
+          "clicks28d": 1,
+          "ctr": 0.0357,
+          "averagePosition": 13.8,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 28,
         "clicks28d": 1,
         "ctr": 0.0357,
@@ -2374,7 +2664,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Strike-Zone (Pos 11–15 Page-2 Top)",
-      "titleCooldownActive": true,
+      "titleCooldownActive": false,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-015-BASELINE",
@@ -2389,7 +2679,7 @@
             "averagePosition": 13.8
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 28,
             "clicks28d": 1,
             "ctr": 0.0357,
@@ -2424,7 +2714,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 28,
             "clicks28d": 1,
             "ctr": 0.0357,
@@ -2512,22 +2802,30 @@
           "ctr": 0,
           "averagePosition": 66.17,
           "notes": "Early Indexing (>Pos 25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 6,
+          "clicks28d": 0,
+          "ctr": 0,
+          "averagePosition": 66.17,
+          "notes": "Early Indexing (>Pos 25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 6,
         "clicks28d": 0,
         "ctr": 0,
         "averagePosition": 66.17,
-        "ga4Views28d": 30,
+        "ga4Views28d": 32,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Early Indexing (>Pos 25)",
-      "titleCooldownActive": true,
+      "titleCooldownActive": false,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-016-BASELINE",
@@ -2542,7 +2840,7 @@
             "averagePosition": 17.1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 6,
             "clicks28d": 0,
             "ctr": 0,
@@ -2577,7 +2875,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 6,
             "clicks28d": 0,
             "ctr": 0,
@@ -2665,11 +2963,19 @@
           "ctr": 0.0278,
           "averagePosition": 19.8,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 36,
+          "clicks28d": 1,
+          "ctr": 0.0278,
+          "averagePosition": 19.8,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 36,
         "clicks28d": 1,
         "ctr": 0.0278,
@@ -2695,7 +3001,7 @@
             "averagePosition": 22.3
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 36,
             "clicks28d": 1,
             "ctr": 0.0278,
@@ -2730,7 +3036,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 36,
             "clicks28d": 1,
             "ctr": 0.0278,
@@ -2765,7 +3071,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 36,
             "clicks28d": 1,
             "ctr": 0.0278,
@@ -2851,11 +3157,19 @@
           "ctr": 0.0256,
           "averagePosition": 10.6,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 39,
+          "clicks28d": 1,
+          "ctr": 0.0256,
+          "averagePosition": 10.6,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 39,
         "clicks28d": 1,
         "ctr": 0.0256,
@@ -2866,7 +3180,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Strike-Zone (Pos 11–15 Page-2 Top)",
-      "titleCooldownActive": true,
+      "titleCooldownActive": false,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-018-BASELINE",
@@ -2881,7 +3195,7 @@
             "averagePosition": 10.6
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 39,
             "clicks28d": 1,
             "ctr": 0.0256,
@@ -2916,7 +3230,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 39,
             "clicks28d": 1,
             "ctr": 0.0256,
@@ -2931,11 +3245,33 @@
             "deltaImpressions28d": 0
           },
           "verdict": "HOLD — Accumulating Impressions"
+        },
+        {
+          "eventId": "EVT-KW-018-22411",
+          "timestamp": "2026-11-30T17:55:22.411Z",
+          "changeType": "TITLE_META_CTR_REWRITE",
+          "summary": "Strike-Zone Buyer Guide (Pos 10.6) summary/CTR upgrade for \"tkl keyboard desk mat\"",
+          "previousTitle": "UK Desk Mat Size Guide: 60×35 cm XL vs 80×40 cm XXL Compared",
+          "newTitle": "UK Desk Mat Size Guide: 60×35 cm XL vs 80×40 cm XXL Compared",
+          "previousMeta": "TKL Keyboard Desk Mat engineered with a 3mm high-density natural rubber base, 360° anti-fray stitched edges &amp; micro-woven cloth in 80×40 cm XXL (and 60×35 cm XL).",
+          "newMeta": "TKL Keyboard Desk Mat engineered with a 4mm high-density natural rubber base, 360° anti-fray stitched edges & micro-woven cloth in 90×40cm, 80×30cm & 60×35cm ",
+          "preChangeSnapshot": {
+            "recordedAt": "2026-11-30",
+            "impressions28d": 39,
+            "clicks28d": 1,
+            "ctr": 0.0256,
+            "averagePosition": 10.6,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "postChangeSnapshot": null,
+          "attributionDelta": null,
+          "verdict": "PENDING_7D_WINDOW"
         }
       ],
-      "lastModifiedAt": "2026-11-09T18:38:35.061Z",
+      "lastModifiedAt": "2026-11-30T17:55:22.411Z",
       "lastModifiedType": "TITLE_META_CTR_REWRITE",
-      "lastTitleChangeAt": "2026-11-09T18:38:35.061Z"
+      "lastTitleChangeAt": "2026-11-30T17:55:22.411Z"
     },
     {
       "id": "KW-019",
@@ -3003,11 +3339,19 @@
           "ctr": 0.0455,
           "averagePosition": 11.8,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 44,
+          "clicks28d": 2,
+          "ctr": 0.0455,
+          "averagePosition": 11.8,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 44,
         "clicks28d": 2,
         "ctr": 0.0455,
@@ -3033,7 +3377,7 @@
             "averagePosition": 11.8
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 44,
             "clicks28d": 2,
             "ctr": 0.0455,
@@ -3117,11 +3461,19 @@
           "ctr": 0.04,
           "averagePosition": 14.1,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 25,
+          "clicks28d": 1,
+          "ctr": 0.04,
+          "averagePosition": 14.1,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 25,
         "clicks28d": 1,
         "ctr": 0.04,
@@ -3147,7 +3499,7 @@
             "averagePosition": 14.1
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 25,
             "clicks28d": 1,
             "ctr": 0.04,
@@ -3231,16 +3583,24 @@
           "ctr": 0.0253,
           "averagePosition": 21.4,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 79,
+          "clicks28d": 2,
+          "ctr": 0.0253,
+          "averagePosition": 21.4,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 79,
         "clicks28d": 2,
         "ctr": 0.0253,
         "averagePosition": 21.4,
-        "ga4Views28d": 283,
+        "ga4Views28d": 395,
         "ga4AddToCarts28d": 0,
         "ga4Purchases28d": 0,
         "ga4RevenueGbp28d": 0
@@ -3261,7 +3621,7 @@
             "averagePosition": 26.8
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 79,
             "clicks28d": 2,
             "ctr": 0.0253,
@@ -3345,11 +3705,19 @@
           "ctr": 0.0476,
           "averagePosition": 8.5,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 21,
+          "clicks28d": 1,
+          "ctr": 0.0476,
+          "averagePosition": 8.5,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 21,
         "clicks28d": 1,
         "ctr": 0.0476,
@@ -3375,7 +3743,7 @@
             "averagePosition": 8.5
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 21,
             "clicks28d": 1,
             "ctr": 0.0476,
@@ -3459,11 +3827,19 @@
           "ctr": 0.0286,
           "averagePosition": 17.5,
           "notes": "Climbing (Pos 16–25)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 35,
+          "clicks28d": 1,
+          "ctr": 0.0286,
+          "averagePosition": 17.5,
+          "notes": "Climbing (Pos 16–25)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 35,
         "clicks28d": 1,
         "ctr": 0.0286,
@@ -3489,7 +3865,7 @@
             "averagePosition": 17.5
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 35,
             "clicks28d": 1,
             "ctr": 0.0286,
@@ -3524,7 +3900,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 35,
             "clicks28d": 1,
             "ctr": 0.0286,
@@ -3559,7 +3935,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 35,
             "clicks28d": 1,
             "ctr": 0.0286,
@@ -3645,11 +4021,19 @@
           "ctr": 0.0667,
           "averagePosition": 12.3,
           "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 15,
+          "clicks28d": 1,
+          "ctr": 0.0667,
+          "averagePosition": 12.3,
+          "notes": "Strike-Zone (Pos 11–15 Page-2 Top)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 15,
         "clicks28d": 1,
         "ctr": 0.0667,
@@ -3675,7 +4059,7 @@
             "averagePosition": 12.3
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 15,
             "clicks28d": 1,
             "ctr": 0.0667,
@@ -3759,11 +4143,19 @@
           "ctr": 0.0588,
           "averagePosition": 9.4,
           "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
+        },
+        {
+          "checkedAt": "2026-11-30",
+          "impressions28d": 34,
+          "clicks28d": 2,
+          "ctr": 0.0588,
+          "averagePosition": 9.4,
+          "notes": "Page-1 Winner (Pos 4–10 Strike-Zone)"
         }
       ],
       "status": "active",
       "latestActual": {
-        "checkedAt": "2026-11-23",
+        "checkedAt": "2026-11-30",
         "impressions28d": 34,
         "clicks28d": 2,
         "ctr": 0.0588,
@@ -3774,7 +4166,7 @@
         "ga4RevenueGbp28d": 0
       },
       "strikeZoneStatus": "Page-1 Winner (Pos 4–10 Strike-Zone)",
-      "titleCooldownActive": true,
+      "titleCooldownActive": false,
       "optimizationEvents": [
         {
           "eventId": "EVT-KW-025-BASELINE",
@@ -3789,7 +4181,7 @@
             "averagePosition": 10.2
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 34,
             "clicks28d": 2,
             "ctr": 0.0588,
@@ -3824,7 +4216,7 @@
             "ga4Purchases28d": 0
           },
           "postChangeSnapshot": {
-            "checkedAt": "2026-11-23",
+            "checkedAt": "2026-11-30",
             "impressions28d": 34,
             "clicks28d": 2,
             "ctr": 0.0588,
@@ -3847,10 +4239,10 @@
     }
   ],
   "storewideLatestGscGa4": {
-    "impressions28d": 217,
-    "clicks28d": 8,
-    "ctr28d": 0.0369,
-    "averagePosition28d": 37.47,
+    "impressions28d": 207,
+    "clicks28d": 6,
+    "ctr28d": 0.029,
+    "averagePosition28d": 44.56,
     "indexedUrls": 1148,
     "notIndexedUrls": 24120,
     "ga4OrganicSessions28d": 412,
@@ -3868,19 +4260,19 @@
     "blockedByRobotsTxt": 24880,
     "notFound404": 6899,
     "indexedThoughBlockedByRobotsTxt": 101,
-    "clicks7d": 6,
+    "clicks7d": 0,
     "impressions7d": 66,
-    "averagePosition7d": 46.09,
+    "averagePosition7d": 48.67,
     "activeCatalogSize": 1500,
     "publishedBuyerGuides": 25
   },
   "calibrationState": {
-    "calibratedAt": "2026-11-23T16:57:31.400Z",
+    "calibratedAt": "2026-11-30T17:55:14.889Z",
     "sampleSize": 25,
     "volumeRealizationMultiplier": 0.673,
     "daysPerDifficultyPoint": 1.626,
     "substrateConversionMultipliers": {
-      "Desk Mats": 1.138,
+      "Desk Mats": 1.056,
       "Canvas Wall Art": 1.05,
       "Ecosystem": 1.25
     }
