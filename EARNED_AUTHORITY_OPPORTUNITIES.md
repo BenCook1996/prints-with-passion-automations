@@ -1,6 +1,6 @@
 # Prints With Passion — Review Rich-Snippet & Earned Authority Tracker
 
-- **Last Updated:** `2026-11-27T17:42:32.110Z`
+- **Last Updated:** `2026-12-02T05:07:43.611Z`
 - **Policy:** 100% White-Hat Earned Authority (Zero Telegraph/dpaste/paste-site link schemes, zero duplicate `/blogs/news` syndication)
 - **Hero PDP Structured Data Check (`/products/table-mountain-cape-town-xxl-desk-mat`):**
   - `Product` Schema Present: `true`
