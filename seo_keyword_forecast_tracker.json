@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "version": "2.1.0-closed-loop",
-  "updatedAt": "2026-11-30T17:55:22.411Z",
+  "updatedAt": "2026-12-03T06:53:11.600Z",
   "trackingCadence": "bi-weekly",
   "storeDomain": "https://printswithpassion.com",
   "storewideMetrics": {
@@ -3086,9 +3086,31 @@
             "deltaImpressions28d": 0
           },
           "verdict": "HOLD — Accumulating Impressions"
+        },
+        {
+          "eventId": "EVT-KW-017-91248",
+          "timestamp": "2026-12-03T06:53:11.247Z",
+          "changeType": "INTERNAL_LINK_SCULPT",
+          "summary": "Injected contextual hub link from /blogs/news/how-to-choose-canvas-wall-art-size-above-uk-sofa-or-bed -> /collections/nature-landscape-canvas-prints (\"Mountain Landscape Canvas Wall Art\")",
+          "previousTitle": null,
+          "newTitle": null,
+          "previousMeta": null,
+          "newMeta": null,
+          "preChangeSnapshot": {
+            "recordedAt": "2026-12-03",
+            "impressions28d": 36,
+            "clicks28d": 1,
+            "ctr": 0.0278,
+            "averagePosition": 19.8,
+            "ga4AddToCarts28d": 1,
+            "ga4Purchases28d": 0
+          },
+          "postChangeSnapshot": null,
+          "attributionDelta": null,
+          "verdict": "PENDING_7D_WINDOW"
         }
       ],
-      "lastModifiedAt": "2026-11-08T19:11:50.005Z",
+      "lastModifiedAt": "2026-12-03T06:53:11.247Z",
       "lastModifiedType": "INTERNAL_LINK_SCULPT"
     },
     {
@@ -3950,9 +3972,31 @@
             "deltaImpressions28d": 0
           },
           "verdict": "HOLD — Accumulating Impressions"
+        },
+        {
+          "eventId": "EVT-KW-023-91600",
+          "timestamp": "2026-12-03T06:53:11.600Z",
+          "changeType": "INTERNAL_LINK_SCULPT",
+          "summary": "Injected contextual hub link from /blogs/news/uk-desk-mat-size-guide-60x35-xl-vs-80x40-xxl-compared -> /collections/desk-accessories (\"Desk Setup Accessories Uk\")",
+          "previousTitle": null,
+          "newTitle": null,
+          "previousMeta": null,
+          "newMeta": null,
+          "preChangeSnapshot": {
+            "recordedAt": "2026-12-03",
+            "impressions28d": 35,
+            "clicks28d": 1,
+            "ctr": 0.0286,
+            "averagePosition": 17.5,
+            "ga4AddToCarts28d": 0,
+            "ga4Purchases28d": 0
+          },
+          "postChangeSnapshot": null,
+          "attributionDelta": null,
+          "verdict": "PENDING_7D_WINDOW"
         }
       ],
-      "lastModifiedAt": "2026-11-08T19:11:50.598Z",
+      "lastModifiedAt": "2026-12-03T06:53:11.600Z",
       "lastModifiedType": "INTERNAL_LINK_SCULPT"
     },
     {
